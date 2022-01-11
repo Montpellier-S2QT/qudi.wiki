@@ -1,1 +1,1 @@
-Welcome to the qudi wiki!
+Welcome to the S2QT qudi wiki!
