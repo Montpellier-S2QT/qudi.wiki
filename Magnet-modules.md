@@ -25,3 +25,9 @@ This feature allows the user to apply an additional perpendicular field. User ha
 ## Status
 
 Displays the current from each axis' power supply and coil. It also indicate the sweeping status of power supplies, either standby or sweeping.
+
+# Scripting this module
+
+Using Jupyter Notebook, one can avoid the graphical interface. 
+
+The only usefull functions here is _go_to_field(Bx, By, Bz)_. Bx, By and Bz has to be given in mT and it will apply the given magnetic field.
