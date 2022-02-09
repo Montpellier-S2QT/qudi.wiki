@@ -1,8 +1,8 @@
 # Introduction
 
-The idea is to use the same GUI and logic to control all the magnets we have. It means that all the specific stuffs have to be done in the hardware. 
+The idea is to use the same GUI and logic to control all the vectorial magnets we have. It means that all the specific stuffs have to be done in the hardware. 
 
-TODO: for now the sc_magnet_logic and coil_magnet_logic are slightly different, it has to be merged at some point.
+_TODO: for now the sc_magnet_logic and coil_magnet_logic are slightly different, it has to be merged at some point._
 
 # Functions and signals of the logic
 
@@ -18,8 +18,8 @@ TODO: for now the sc_magnet_logic and coil_magnet_logic are slightly different, 
 
 ## Signals
 
-`sigFieldSet`: emitted at the end of the sweep. Is connected to the _enable_gui_ function in the GUI.
-`sigCurrentsValuesUpdated`: emitted in the _get_currents_ function and sending the actual current in the power supply and coil. Is connected to the _update_currents_display_ function in the GUI.
+`sigFieldSet`: emitted at the end of the sweep. Is connected to the _enable_gui_ function in the GUI. \
+`sigCurrentsValuesUpdated`: emitted in the _get_currents_ function and sending the actual current in the power supply and coil. Is connected to the _update_currents_display_ function in the GUI. \
 `sigNewFieldValues`: emitted at the end of the sweep. It gives the corrected (if needed) field value in mT. Is connected to the _update_field_values_ in the GUI.
 
 # Attocube SC magnet hardware
@@ -27,4 +27,4 @@ TODO: for now the sc_magnet_logic and coil_magnet_logic are slightly different, 
 For the details about Attocube's APS100, see the documentation. 
 
 The only functions that may be changed are:
-`sweep_coil(Amps, coil)`: Test d'abord 
+`sweep_coil(Amps, coil)`: to test
