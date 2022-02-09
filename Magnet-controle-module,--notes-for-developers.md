@@ -29,21 +29,22 @@ For the details about Attocube's APS100 and specifically the string orders, see 
 ## Useful functions
 
 The only functions that may be changed are:
+
 `query_device(axis, message, discarded_line_nb=1)`: The query function from VISA ResourceManager is not working here, probably due to the latency of the APS100[[1]](https://github.com/Montpellier-S2QT/qudi/wiki/Trust-me). Actually, the APS100 is sending several echoes instead of one. It means that we have to discard those additional echoes. 
 For now, we discard _discarded_line_nb_ echoes and keep the last one as the response.
 
 `sweep_coil(Amps, coil)`: This is the core function. 
 It first checks that the coil is not sweeping, the permanent heater is off, the unit is in amps and if the coil is already at the desired value.
 Then, it sweeps the power supply's current to the coil's current. It turns on the permanent heater, sweep the power supply's (and coil's since they are now connected) current to the desired value, turns off the heater (to disconnect the power supply from the coil) and bring back the power supply's current to zero. 
-During all the sweeps, it call the _sweep_until_target_ functions to wait for the end of the sweep before going to the next step.
+During all the sweeps, it calls the _sweep_until_target_ function to wait for the end of the sweep before going to the next step.
 
 `sweep_until_target(axis, target, coil)`: This function checks if the sweep is complete. To do so, it checks every 2s (arbitrary) if the power supply's current has reached the desired current. 
 
-`get_constraints()`: Gives the magnets constraints written in the _interface_.
+`get_constraints()`: Gives magnets constraints written in the _interface_.
 
 ## Write and read functions
 
-All the functions in this part are writing orders to the magnets or reading its state. See the APS100 doc for more details.
+All the functions in this part are writing orders to the magnet or reading its state. See the APS100 doc for more details.
 
 ## Useless functions
 
