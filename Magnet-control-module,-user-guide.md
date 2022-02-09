@@ -1,6 +1,6 @@
 
 This module is used to operate a vectorial 3 axis magnet (superconducting or regular coils) \
-[Notes for the developers](https://github.com/Montpellier-S2QT/qudi/wiki/Magnet-controle-module,--notes-for-developers)
+[Notes for the developers](https://github.com/Montpellier-S2QT/qudi/wiki/Magnet-control-module,--notes-for-developers)
 
 
 # Graphical interface
