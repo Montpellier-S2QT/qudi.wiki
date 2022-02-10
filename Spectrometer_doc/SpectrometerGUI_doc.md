@@ -37,9 +37,7 @@ The GUI is organized in 4 tabs that follow the typical path of spectroscopy sess
 
 In this first tab, you’ll give the general settings of both spectrometer and camera. This settings should not change very often during your session.
 
-<img src="Spectrometer_doc/settings.png" width="600">
-
-[[Spectrometer_doc/settings.png]]
+<img src="Spectrometer_doc/settings.png" width="800">
 
 The left-hand column corresponds to the general settings of the spectrometer :
 - _grating_ (in case of a multiple-grating turret)
@@ -61,7 +59,7 @@ The actual temperature is indicated on the bottom-right corner indicator.
 
 ## 2.2. Image
 
-[[Spectrometer_doc/image.png]]
+<img src="Spectrometer_doc/image.png" width="800">
 
 Now that you chose your general settings, you need to see what you have on your sensor. Whether to make an image, or a spectrum, or some other kind of measure (multispectrum, series…). So, let’s make an image with the second tab.
 On the right hand column, you’ll set the following parameters :
@@ -92,14 +90,15 @@ The parameters for IMAGE_ADVANCED are the following :
 - the binning : to enter in the two corresponding boxes.
 
 ## 2.3. Alignment
-[[Spectrometer_doc/Alignment.png]]
+
+<img src="Spectrometer_doc/Alignment.png" width="800">
 
 After selecting a region of interest on the previous tab (image), you may try to optimize your signal using the Alignment tab. In this tab, the plot will represent the integrated number of counts of the selected area.
 
 ## 2.4. Spectrum
 
 Finally, the « Spectrum » tab will gather the parameters for the final spectrum acquisition.
-[[Spectrometer_doc/Spectrum.png]]
+<img src="Spectrometer_doc/Spectrum.png" width="800">
 
 On the right-hand column, you will set the spectrum acquisition parameter :
 - read mode :
