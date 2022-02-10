@@ -78,4 +78,4 @@ gui:
         connect:
             scmagnetlogic: 'scmagnetlogic'
             coilmagnetlogic: 'magnetlogic'
-        magnet_type: 'supra'```
+        magnet_type: 'supra'
