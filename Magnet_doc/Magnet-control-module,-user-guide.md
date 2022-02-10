@@ -5,7 +5,7 @@ This module is used to operate a vectorial 3 axis magnet (superconducting or reg
 
 # Graphical interface
 
-![](http://image.noelshack.com/fichiers/2022/06/2/1644334883-magnet-gui.png)
+<img src=Magnet_doc/gui_screenshot.png" width="800">
 
 Using the Vector Magnet GUI, one can apply a magnetic field along a well-defined direction. 
 

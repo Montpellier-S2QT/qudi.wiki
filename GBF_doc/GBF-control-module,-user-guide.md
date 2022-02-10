@@ -3,7 +3,7 @@ This module is used to control a simple function generator (GBF) and in particul
 
 # Graphical interface
 
-![](http://image.noelshack.com/fichiers/2022/06/3/1644417818-gbf-user-guide-1.png)
+<img src="GBF_doc/gui_screenshot.png" width="800">
 
 Using the GBF GUI, we can control the different parameters on the GBF and also apply AC electric fields for spin echo measurement calibration. 
 
