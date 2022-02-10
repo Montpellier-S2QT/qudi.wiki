@@ -12,6 +12,11 @@ But in this module there is one main function (the AC electric field measurement
 
 `sigCurrentParameters` : used in the function `get_gbf_parameters` and send a signal with a dictionary with all the current parameters set on the hardware.
 
-`sigTimerUpdated` : signal emit by the pulsemeasurementlogic module when the measurement is running. The signal is composed by three parameters but only the first one "elapsed_time" is important because it is the current time of measurement in this module. The signal activate the function\\ `_finish_Efield_measure` which verify if this "elapsed_time" is larger than the measurement time previously set. If this condition is not verify, nothing happens.\\
-`sigUpdatedEfield` : used in the function `_finish_Efield_measure` with the data array to update in the graphical user interface.\\
+
+`sigTimerUpdated` : signal emit by the pulsemeasurementlogic module when the measurement is running. The signal is composed by three parameters but only the first one "elapsed_time" is important because it is the current time of measurement in this module. The signal activate the function
+
+`_finish_Efield_measure` which verify if this "elapsed_time" is larger than the measurement time previously set. If this condition is not verify, nothing happens.
+
+`sigUpdatedEfield` : used in the function `_finish_Efield_measure` with the data array to update in the graphical user interface.
+
 `sigAmplitudeVerification` : used in the `_finish_Efield_measure` without nothing just to activate the verification of the next amplitude value measurement.
