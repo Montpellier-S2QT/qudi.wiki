@@ -36,6 +36,9 @@ The GUI is organized in 4 tabs that follow the typical path of spectroscopy sess
 ## 2.1. Settings
 
 In this first tab, you’ll give the general settings of both spectrometer and camera. This settings should not change very often during your session.
+
+<img src="Spectrometer_doc/settings.png" width="600">
+
 [[Spectrometer_doc/settings.png]]
 
 The left-hand column corresponds to the general settings of the spectrometer :
