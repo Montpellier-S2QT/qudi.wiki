@@ -36,7 +36,7 @@ The GUI is organized in 4 tabs that follow the typical path of spectroscopy sess
 ## 2.1. Settings
 
 In this first tab, you’ll give the general settings of both spectrometer and camera. This settings should not change very often during your session.
-![](settings.png)
+[[Spectrometer_doc/settings.png]]
 
 The left-hand column corresponds to the general settings of the spectrometer :
 - _grating_ (in case of a multiple-grating turret)
@@ -58,7 +58,7 @@ The actual temperature is indicated on the bottom-right corner indicator.
 
 ## 2.2. Image
 
-![](image.png)
+[[Spectrometer_doc/image.png]]
 
 Now that you chose your general settings, you need to see what you have on your sensor. Whether to make an image, or a spectrum, or some other kind of measure (multispectrum, series…). So, let’s make an image with the second tab.
 On the right hand column, you’ll set the following parameters :
@@ -89,14 +89,15 @@ The parameters for IMAGE_ADVANCED are the following :
 - the binning : to enter in the two corresponding boxes.
 
 ## 2.3. Alignment
-![](Alignment.png)
+[[Spectrometer_doc/Alignment.png]]
 
 After selecting a region of interest on the previous tab (image), you may try to optimize your signal using the Alignment tab. In this tab, the plot will represent the integrated number of counts of the selected area.
 
 ## 2.4. Spectrum
 
 Finally, the « Spectrum » tab will gather the parameters for the final spectrum acquisition.
-![](Spectrum.png)
+[[Spectrometer_doc/Spectrum.png]]
+
 On the right-hand column, you will set the spectrum acquisition parameter :
 - read mode :
 	`FVB` (Full Vertical Binning)
@@ -113,7 +114,8 @@ The `MULTI_SCAN` settings have to be detailled in the box bellow.
 
 For simplicity of this document, we just report her the list of the function names. For more details, please dig into the code, where each function is documented.
 
-'acquired_data',
+```
+ 'acquired_data',
  'acquired_wavelength',
  'acquisition_mode',
  'acquisition_params',
@@ -211,10 +213,12 @@ For simplicity of this document, we just report her the list of the function nam
  'tr',
  'trigger_mode',
  'wavelength_calibration',
- 'wavelength_spectrum']
+ 'wavelength_spectrum'
+```
 
 The reduced list of functions you may use for scripting should be :
 
+```
  'acquired_data',
  'acquired_wavelength',
  'acquisition_mode',
@@ -232,7 +236,7 @@ The reduced list of functions you may use for scripting should be :
  'get_output_slit_width',
  'grating',
  'image_advanced_area',
-'image_advanced_binning',
+ 'image_advanced_binning',
  'inherits',
  'input_port',
  'input_slit_width',
@@ -254,8 +258,9 @@ The reduced list of functions you may use for scripting should be :
  'take_acquisition',
  'temperature_setpoint',
  'trigger_mode',
-'wavelength_calibration',
- 'wavelength_spectrum']
+ 'wavelength_calibration',
+ 'wavelength_spectrum'
+```
 
 # **4. Scripts examples**
 
