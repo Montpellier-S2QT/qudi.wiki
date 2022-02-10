@@ -70,6 +70,12 @@ logic:
             odmrlogic: 'odmrlogic'
             powersupply: 'mydummygbf'
 gui:
+    tray:
+        module.Class: 'trayicon.TrayIcon'
+
+    man:
+        module.Class: 'manager.managergui.ManagerGui'
+
     gbf_gui:
         module.Class: 'gbf_controlgui.GBFcontrolGui'
         connect:
