@@ -1,7 +1,7 @@
 [Home](https://github.com/Montpellier-S2QT/qudi/wiki)
 
 #### Spectrometer toolchain
-* [User guide](https://github.com/Montpellier-S2QT/qudi/wiki/Spectrometer_doc/SpectrometerGUI_doc) 
+* [User guide](https://github.com/Montpellier-S2QT/qudi/wiki/SpectrometerGUI_doc) 
 * [Notes about code](TODO ADRIEN !!!)
 
 
