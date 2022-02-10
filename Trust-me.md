@@ -1,1 +1,1 @@
-Trust me
+Trust us
