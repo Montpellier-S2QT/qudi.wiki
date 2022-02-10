@@ -6,7 +6,7 @@ Regarding the module, we can discuss first of the two useful functions which all
 
 But in this module there is one main function (the AC electric field measurement depending on the amplitude) which use few signals. This function is "connected" to differents functions but I will just show you the three main to understand how the AC electric field measurement works. First you need to use a dictionary with the 8 importants parameters and you can start the function `do_the_ramp`. This function will prepare all the differents tools to measure the electric field for differents value of the amplitude. At the end, the pulsemeasurementlogic is started using the function `_launch_Efield_measure`. After that, a signal is received with the information of the current measurement on the pulsemeasurementlogic. When this time is larger than the measurement time set in the dictionary, the function `_finish_Efield_measure` is activated. The data are put in different arrays and two signals are emitted. First the signal to the GUI to update the draw figure, and the second signal is sent to the function `_verification_next_amplitude`. In this function, the current amplitude is updated with the step amplitude, and if the new amplitude value is smaller than the max amplitude set by the user in the dictionary, the order to start again the  function `_launch_Efield_measure` with the new amplitude value. You can have more details in the figure here.
 
-![](http://image.noelshack.com/fichiers/2022/06/4/1644504537-gbf-note-for-developpers-1.png)
+![]http://image.noelshack.com/fichiers/2022/06/4/1644506254-gbf-note-for-developpers-1.png
 
 ## Signals
 
