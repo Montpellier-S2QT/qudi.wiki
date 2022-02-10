@@ -1,3 +1,3 @@
-Trust me
+Trust us
 
 test
