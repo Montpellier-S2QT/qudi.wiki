@@ -57,10 +57,6 @@ logic:
             powersupply: 'dummymagnet'
 
 gui:
-    tray:
-        module.Class: 'trayicon.TrayIcon'
-    man:
-        module.Class: 'manager.managergui.ManagerGui'
     magnet:
         module.Class: 'vector_magnet.vector_magnetgui.VectorMagnetGui'
         connect:
