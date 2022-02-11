@@ -9,15 +9,17 @@ This module is here to help you to handle the general metadata. It is like a GUI
 
 At the moment, the odmr module automatically sends the CW parameters as metadata in the save logic. More modules will behave similarly in the future.
 
+[Notes about code](https://github.com/Montpellier-S2QT/qudi/wiki/Metadata-module,--notes-for-developers)
+
 ## GUI description
 
 The GUI is very simple. Everytime a new parameter is added, a new line appears, allowing you to read, edit or even remove it.
 
-<img src="Metadata_doc/screenshot.png" width="800">
+<img src="Metadata_doc/screenshot.png" width="500">
 
 To add a new parameter, click the "Add entry" button. A small dialog opens, where you can set the parameter name ("Key" field), and its value. For numeric parameters, I recommend putting the unit at the end of the name, so that the value can actually be treated as a number.
 
-<img src="Metadata_doc/screenshot_dialog.png" width="800">
+<img src="Metadata_doc/screenshot_dialog.png" width="500">
 
 At the bottom of the window, the timestamp of the last file which was saved, and the associated module name are displayed.
 
@@ -30,7 +32,6 @@ There is a new possibilty to connect another savelogic to the main one, in order
 ### Without remote PC
 
 ```
-
 logic:
     savelogic:
         module.Class: 'save_logic.SaveLogic'
@@ -74,14 +75,12 @@ gui:
         module.Class: 'metadata.metadatagui.MetadataGui'
         read_only: False
         connect:
-            savelogic: 'savelogic'
-			
+            savelogic: 'savelogic'		
 ```
 
 On the remote PC:
 
 ```
-
 logic:
     saveremote:
         module.Class: 'save_logic.SaveLogic'
