@@ -5,7 +5,7 @@ This module is used to operate a vectorial 3 axis magnet (superconducting or reg
 
 # Graphical interface
 
-<img src=Magnet_doc/gui_screenshot.png" width="800">
+<img src="Magnet_doc/gui_screenshot.png" width="800">
 
 Using the Vector Magnet GUI, one can apply a magnetic field along a well-defined direction. 
 
@@ -34,19 +34,7 @@ The only useful function here is _go_to_field(Bx, By, Bz)_. The Bx, By and Bz co
 
 # Config files
 
-```# Config file for a simple simulation of the core functions: Confocal, counter,
-#
-#
-# IMPORTANT: The format of every 'module.Class' line has changed on 28.6.2015.
-# =========  The class name now needs to be explicitly given here in the config.
-#		  the config line must the form package.module.Class.ClassName
-global:
-    # list of modules to load when starting
-    startup: ['man', 'tray']
-
-    ## For controlling the appearance of the GUI:
-    stylesheet: 'qdark.qss'
-
+```
 hardware:
     dummyscmagnet:
         module.Class: 'sc_magnet.attocube_sc_magnet_dummy.SuperConductingMagnet'
@@ -79,3 +67,4 @@ gui:
             scmagnetlogic: 'scmagnetlogic'
             coilmagnetlogic: 'magnetlogic'
         magnet_type: 'supra'
+```
