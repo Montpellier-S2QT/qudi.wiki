@@ -11,7 +11,7 @@ At the moment, the odmr module automatically sends the CW parameters as metadata
 
 [Notes about code](https://github.com/Montpellier-S2QT/qudi/wiki/Metadata-module,--notes-for-developers)
 
-## GUI description
+# GUI description
 
 The GUI is very simple. Everytime a new parameter is added, a new line appears, allowing you to read, edit or even remove it.
 
@@ -23,13 +23,13 @@ To add a new parameter, click the "Add entry" button. A small dialog opens, wher
 
 At the bottom of the window, the timestamp of the last file which was saved, and the associated module name are displayed.
 
-## Working with a remote PC
+# Working with a remote PC
 
 There is a new possibilty to connect another savelogic to the main one, in order to send the metadata to a remote PC. In this case, when the metadata is updated, the main savelogic also modifies the metadata of the remote savelogic. With this application in mind, the metadatagui can be launched as read-only, in order to display the metadata of the remote savelogic.
 
-## Config file example
+# Config file example
 
-### Without remote PC
+## Without remote PC
 
 ```
 logic:
@@ -50,7 +50,7 @@ gui:
 
 ```
 
-### With a remote PC
+## With a remote PC
 
 On the main PC:
 
