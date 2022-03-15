@@ -2,10 +2,21 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="4632c3c0-a300-43e3-a6a7-107cac7f3c73" name="Changes" comment="">
+<<<<<<< HEAD
       <change beforePath="$PROJECT_DIR$/Spectrometer/user_guide/Alignment.png" beforeDir="false" afterPath="$PROJECT_DIR$/Spectrometer/user_guide/alignment.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Spectrometer/user_guide/SpectrometerGUI_user_guide.md" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Spectrometer/user_guide/Spectrum.png" beforeDir="false" afterPath="$PROJECT_DIR$/Spectrometer/user_guide/spectrum.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
+=======
+      <change afterPath="$PROJECT_DIR$/Spectrometer/doc/spectrometer_doc.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/qudi.wiki.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/qudi.wiki.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Spectrometer_doc/Alignment.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Spectrometer_doc/SpectrometerGUI_doc.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Spectrometer_doc/Spectrum.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Spectrometer_doc/image.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Spectrometer_doc/settings.png" beforeDir="false" />
+>>>>>>> master
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +49,11 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1647333841525</updated>
+<<<<<<< HEAD
       <workItem from="1647333842701" duration="12166000" />
+=======
+      <workItem from="1647333842701" duration="12025000" />
+>>>>>>> master
     </task>
     <servers />
   </component>
